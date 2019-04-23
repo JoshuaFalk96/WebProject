@@ -7,7 +7,10 @@
 </head>
 
 <body>
-    <h1>Schloss Neuschwanstein</h1>
+    <?php
+    include("header.php")
+    ?>
+    <h2>Schloss Neuschwanstein</h2>
     <img src="neuschwanstein.jpg" alt="Neuschwanstein" height="400" width="600">
     <p>
         <strong>Standort:</strong>
