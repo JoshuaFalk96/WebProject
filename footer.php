@@ -1,15 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <title>Document</title>
 </head>
+
 <body>
-   
-    <hr>  
-   
+
+    <hr>
+
     <footer>
-        <p> Copyright 2019, Burge in Europa</p>
+        <p> Copyright 2019, Burgen in Europa</p>
     </footer>
 
 </body>
+
 </html>
