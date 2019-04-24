@@ -10,7 +10,7 @@
     <hr>
 
     <footer>
-        <p> Copyright 2019, Burgen in Europa</p>
+        <p> Copyright 2019, Burgen Europas</p>
     </footer>
 
 </body>

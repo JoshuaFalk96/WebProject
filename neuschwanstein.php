@@ -8,8 +8,13 @@
 
 <body>
     <?php
-    include("header.php")
+        include("header.php")
     ?>
+    <hr>
+    <?php
+        include("nav.php")
+    ?>
+    <hr>
     <h2>Schloss Neuschwanstein</h2>
     <img src="neuschwanstein.jpg" alt="Neuschwanstein" height="400" width="600">
     <p>
@@ -62,7 +67,7 @@
         </form>
     </div>
     <?php
-    include("footer.php")
+        include("footer.php")
     ?>
 </body>
 

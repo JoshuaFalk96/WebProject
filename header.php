@@ -1,8 +1,13 @@
-<h1>Burgen in Europa</h1>
-
-<ul>
-    <li><a href="">Start</a></li>
-    <li><a href="karte.html">Karte</a></li>
-    <li><a href="archive.html">Liste aller Burgen</a></li>
-    <li><a href="profile.html">Profil</a></li>
-</ul>
+<li>
+    <h1>Burgen Europas</h1>
+</li>
+<li>
+    <form>
+        <input type="text" name="search" size="40" maxlength="50">
+        <input type="submit" value="Suchen">
+    </form>
+</li>
+<li>
+    <a href="">Anmelden</a>/
+    <a href="">Registrieren</a>
+</li>
