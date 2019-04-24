@@ -8,6 +8,6 @@
     </form>
 </li>
 <li>
-    <a href="">Anmelden</a>/
-    <a href="">Registrieren</a>
+    <a href="anmeldung.php">Anmelden</a>/
+    <a href="registrierung.php">Registrieren</a>
 </li>
